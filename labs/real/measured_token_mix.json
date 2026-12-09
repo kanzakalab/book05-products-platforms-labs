@@ -1,0 +1,66 @@
+{
+ "tokenizer": "qwen2.5:3b",
+ "questions": 20,
+ "mean_question_tokens": {
+  "english": 10.3,
+  "bangla": 37.5,
+  "banglish": 10.8
+ },
+ "question_ratio": {
+  "english": 1.0,
+  "bangla": 3.62,
+  "banglish": 1.05
+ },
+ "policy_tokens": {
+  "english": 227,
+  "bangla": 744
+ },
+ "policy_ratio_bangla": 3.28,
+ "lab_ratio": {
+  "english": 1.0,
+  "bangla": 3.62,
+  "banglish": 1.05
+ },
+ "measured_token_ranges": {
+  "english": [
+   700,
+   1300
+  ],
+  "bangla": [
+   2534,
+   4706
+  ],
+  "banglish": [
+   735,
+   1365
+  ]
+ },
+ "margins_lab": {
+  "priced on (mostly English)": [
+   15.26,
+   0.619
+  ],
+  "ledgerline": [
+   24.48,
+   0.388
+  ],
+  "meghdut": [
+   41.18,
+   -0.03
+  ]
+ },
+ "margins_measured_ratio": {
+  "priced on (mostly English)": [
+   15.26,
+   0.619
+  ],
+  "ledgerline": [
+   24.48,
+   0.388
+  ],
+  "meghdut": [
+   41.18,
+   -0.03
+  ]
+ }
+}
